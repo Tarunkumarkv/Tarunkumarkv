@@ -1,4 +1,4 @@
-# Hi there, I'm Tarun Kumar 👋
+# Hello , I'm Tarun Kumar 
 
 ### 🎓 Electronics & Communication Engineering (Honours) | Aspiring VLSI & Hardware Engineer
 
