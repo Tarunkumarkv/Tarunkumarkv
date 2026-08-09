@@ -20,14 +20,9 @@ I am a 7th-semester ECE undergraduate at Manipal Institute of Technology with a 
 *   **[4-Bit Synchronous Up-Counter (RTL-to-GDS)](https://github.com/Tarunkumarkv/4-bit-synchronous-up-counter)** 
     *   Designed and verified a 4-bit synchronous up-counter with reset functionality, carrying the design through complete physical implementation.
 
-## 📊 GitHub Stats
-<!-- You can use open-source widgets to display your stats automatically -->
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tarunkumarkv&show_icons=true&theme=radical" alt="Tarun's GitHub Stats" />
-</p>
 
 ## 📫 Let's Connect
-*   **LinkedIn:** [www.linkedin.com/in/tarun-kumar-133b012b8]
+*   **LinkedIn:** www.linkedin.com/in/tarun-kumar-133b012b8
 *   **Email:** kvtarun2005@gmail.com
 
 ---
