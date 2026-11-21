@@ -1,10 +1,8 @@
 # Tarun Kumar K.V
 
-**Digital VLSI, RTL Design & Physical Implementation · B.Tech ECE @ Manipal Institute of Technology (MAHE, '27)**
+**Digital VLSI, RTL Design & Physical Implementation** · B.Tech ECE @ Manipal Institute of Technology (MAHE, '27)
 
-[![Portfolio](https://img.shields.io/badge/Interactive_Silicon_Portfolio-tarunkumarkv.github.io-0F172A?style=flat-square&logo=googlechrome&logoColor=38BDF8)](https://tarunkumarkv.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-tarun--kumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarun-kumar-133b012b8)
-[![Email](https://img.shields.io/badge/Email-kvtarun2005%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kvtarun2005@gmail.com)
+[**Portfolio — tarunkumarkv.github.io ↗**](https://tarunkumarkv.github.io) &nbsp;·&nbsp; [**LinkedIn — tarun-kumar ↗**](https://www.linkedin.com/in/tarun-kumar-133b012b8) &nbsp;·&nbsp; [**kvtarun2005@gmail.com**](mailto:kvtarun2005@gmail.com)
 
 ---
 
@@ -26,7 +24,7 @@ Undergraduate in **Electronics & Communication Engineering** focused on **synthe
 
 Deterministic 20 MHz digital controller for HC-SR04 time-of-flight distance measurement, taken from behavioral Verilog RTL to DRC/LVS-clean GDSII in **OpenLane 2** (`sky130_fd_sc_hd`).
 
-> **[Explore Interactive Die Floorplan & 20 MHz FSM Waveform Analyzer →](https://tarunkumarkv.github.io/#floorplan)**
+> [**Explore Interactive Die Floorplan & 20 MHz FSM Waveform Analyzer →**](https://tarunkumarkv.github.io/#floorplan)
 
 | Parameter | Post-Layout Value | Signoff Metric | Post-Layout Value |
 | :--- | :--- | :--- | :--- |
