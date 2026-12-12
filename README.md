@@ -22,7 +22,7 @@ Undergraduate in **Electronics & Communication Engineering** focused on **synthe
 
 ### Flagship Silicon Implementation — [`Ultrasonic-Parking-Sensor-ASIC`](https://github.com/Tarunkumarkv/Ultrasonic-Parking-Sensor-ASIC)
 
-Deterministic 20 MHz digital controller for HC-SR04 time-of-flight distance measurement, taken from behavioral Verilog RTL to DRC/LVS-clean GDSII in **OpenLane 2** (`sky130_fd_sc_hd`).
+Deterministic 20 MHz digital controller for HC-SR04 time-of-flight distance measurement, taken from behavioral Verilog RTL to DRC/LVS-clean GDSII in **OpenLane 2** (`sky130_fd_sc_hd`). **Presented as a first-author IEEE conference paper at ISENSE 2026 (IIIT Kottayam · IEEE Kerala Section, Dec 11–12, 2026; IEEE PDF eXpress Approved for IEEE Xplore, Paper ID `2026349749`).**
 
 > [**Explore Interactive Die Floorplan & 20 MHz FSM Waveform Analyzer →**](https://tarunkumarkv.github.io/#floorplan)
 
@@ -46,6 +46,14 @@ Deterministic 20 MHz digital controller for HC-SR04 time-of-flight distance meas
 | **STM32 Real-Time Air Quality Monitor** | `STM32F103` `Embedded C` | Multi-sensor domestic environmental telemetry node interfacing `STM32F103C8T6` (Blue Pill) with `MQ-135` gas, `PM2.5` optical dust, and `DS18B20` 1-Wire temperature sensors via `ST-Link V2`. |
 | **50-Node MANET AODV Black Hole Analysis** | `Network Sim` `AODV` | Simulated sequence-number spoofing and packet-drop injection in a 50-node Mobile Ad-hoc Network, quantifying Packet Delivery Ratio (PDR) collapse from `98%` baseline to `<20%`. |
 | **74-Series 4-Bit Binary ALU Calculator** | `Discrete TTL` `Proteus` | Board-level 4-bit adder, subtractor, and multiplier built entirely from 74-series TTL ICs (`7483`, `7404`, `7408`, `74153`) with 2-bit operation select and LED readout. |
+
+---
+
+### Publication
+
+* **Design and Implementation of an Ultrasonic Parking Sensor ASIC** — **Tarun Kumar KV** (First Author & Presenter), Shounak De
+  * Presented at the **2nd International Conference on Smart Electronics and Communication Systems (ISENSE 2026)**, IEEE Kerala Section · Dept. of ECE, **Indian Institute of Information Technology (IIIT) Kottayam** *(Dec 11–12, 2026)*.
+  * Camera-ready manuscript verified and **Approved via IEEE PDF eXpress** for **IEEE Xplore** proceedings (`Conference ID: 70654X` · `Paper ID: 2026349749` · `Certificate No.: IIITK/ISENSE/2026/PAPER/031`).
 
 ---
 
